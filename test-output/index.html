@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 16 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\RAJMOHAN THANGARAJU\AppData\Local\Temp\testng-eclipse-1703306844\testng-customsuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">54 methods, 16 failed,   38 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Create booking with missing mandatory field&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Create booking with missing mandatory field", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.ping.HealthCheckTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_38 → Validate API responds successfully for health check request&quot;, &quot;Health Check (Ping) API&quot;)">runScenario("TC_38 → Validate API responds successfully for health check request", "Health Check (Ping) API")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.ping.HealthCheckTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_39 → Validate API is accessible multiple times without failure (Data Table)&quot;, &quot;Health Check (Pin...)">runScenario("TC_39 → Validate API is accessible multiple times without failure (Data Table)", "Health Check (Pin...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC9", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC9", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.DeleteTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_33 → Validate booking is deleted with valid ID &amp; token&quot;, &quot;Delete Booking Module&quot;)">runScenario("TC_33 → Validate booking is deleted with valid ID & token", "Delete Booking Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.auth.AuthTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC4&quot;, &quot;Create Token test cases&quot;)">runScenario("TC4", "Create Token test cases")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Create booking with invalid date format&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Create booking with invalid date format", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Create booking with totalprice as string&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Create booking with totalprice as string", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Create booking with empty mandatory fields&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Create booking with empty mandatory fields", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC9", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC9", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.ping.HealthCheckTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_40 → Validate no authentication is required for ping API&quot;, &quot;Health Check (Ping) API&quot;)">runScenario("TC_40 → Validate no authentication is required for ping API", "Health Check (Ping) API")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.auth.AuthTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC3&quot;, &quot;Create Token test cases&quot;)">runScenario("TC3", "Create Token test cases")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.UpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_27 Validate update with non-existing booking ID&quot;, &quot;Validate Complete Updation of Booking using P...)">runScenario("TC_27 Validate update with non-existing booking ID", "Validate Complete Updation of Booking using P...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.ping.HealthCheckTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_41 → Validate API behaviour with uppercase endpoint&quot;, &quot;Health Check (Ping) API&quot;)">runScenario("TC_41 → Validate API behaviour with uppercase endpoint", "Health Check (Ping) API")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.UpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_26 Validate update without lastname but valid totalprice &amp; depositpaid&quot;, &quot;Validate Complete Upda...)">runScenario("TC_26 Validate update without lastname but valid totalprice & depositpaid", "Validate Complete Upda...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.DeleteTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_34 → Deletion fails when authentication token is missing (Data Table)&quot;, &quot;Delete Booking Module&quot;)">runScenario("TC_34 → Deletion fails when authentication token is missing (Data Table)", "Delete Booking Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.auth.AuthTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC1&quot;, &quot;Create Token test cases&quot;)">runScenario("TC1", "Create Token test cases")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.auth.AuthTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC2&quot;, &quot;Create Token test cases&quot;)">runScenario("TC2", "Create Token test cases")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_10 Get booking using valid booking id&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">runScenario("TC_10 Get booking using valid booking id", "Validate retrieval of Booking using Booking Id")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Create new booking with valid data&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Create new booking with valid data", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_13 Validate booking response data values&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">runScenario("TC_13 Validate booking response data values", "Validate retrieval of Booking using Booking Id")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.UpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_22 Validate update without mandatory field lastname&quot;, &quot;Validate Complete Updation of Booking usi...)">runScenario("TC_22 Validate update without mandatory field lastname", "Validate Complete Updation of Booking usi...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_14 Get error for invalid booking id&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">runScenario("TC_14 Get error for invalid booking id", "Validate retrieval of Booking using Booking Id")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.ping.HealthCheckTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_42 → Validate API returns error for invalid endpoint&quot;, &quot;Health Check (Ping) API&quot;)">runScenario("TC_42 → Validate API returns error for invalid endpoint", "Health Check (Ping) API")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC6&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC6", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC8", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC7", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.DeleteTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_35 → Verify deleted booking cannot be retrieved via GET&quot;, &quot;Delete Booking Module&quot;)">runScenario("TC_35 → Verify deleted booking cannot be retrieved via GET", "Delete Booking Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.UpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_25 Validate update with valid booking dates&quot;, &quot;Validate Complete Updation of Booking using PUT&quot;)">runScenario("TC_25 Validate update with valid booking dates", "Validate Complete Updation of Booking using PUT")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_11 Validate booking data is returned&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">runScenario("TC_11 Validate booking data is returned", "Validate retrieval of Booking using Booking Id")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.UpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_23 Validate complete update with valid data&quot;, &quot;Validate Complete Updation of Booking using PUT&quot;)">runScenario("TC_23 Validate complete update with valid data", "Validate Complete Updation of Booking using PUT")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Validate request and response data&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Validate request and response data", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.auth.AuthTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC2&quot;, &quot;Create Token test cases&quot;)">runScenario("TC2", "Create Token test cases")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.PartialUpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_31 Validate multiple fields update&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">runScenario("TC_31 Validate multiple fields update", "Validate Partial Update of Booking using PATCH")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.UpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_24 Validate update with all fields changed&quot;, &quot;Validate Complete Updation of Booking using PUT&quot;)">runScenario("TC_24 Validate update with all fields changed", "Validate Complete Updation of Booking using PUT")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC8", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.CreateBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;Create booking and validate booking id&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">runScenario("Create booking and validate booking id", "Validate Complete Creation of Booking using POST")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.PartialUpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_28 Validate only firstname is updated&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">runScenario("TC_28 Validate only firstname is updated", "Validate Partial Update of Booking using PATCH")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.PartialUpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_30 Validate PATCH depositpaid field update&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">runScenario("TC_30 Validate PATCH depositpaid field update", "Validate Partial Update of Booking using PATCH")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetBookingTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_12 Validate mandatory fields in booking response&quot;, &quot;Validate retrieval of Booking using Booking ...)">runScenario("TC_12 Validate mandatory fields in booking response", "Validate retrieval of Booking using Booking ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC7", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.PartialUpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_29 Validate only totalprice is updated&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">runScenario("TC_29 Validate only totalprice is updated", "Validate Partial Update of Booking using PATCH")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC8", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC8", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.PartialUpdateTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_32 Validate invalid token error&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">runScenario("TC_32 Validate invalid token error", "Validate Partial Update of Booking using PATCH")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.DeleteTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_36 → Validate error when deleting an already deleted booking&quot;, &quot;Delete Booking Module&quot;)">runScenario("TC_36 → Validate error when deleting an already deleted booking", "Delete Booking Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC7", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC7", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.DeleteTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC_37 → Verify 403 error when no authentication is provided&quot;, &quot;Delete Booking Module&quot;)">runScenario("TC_37 → Verify 403 error when no authentication is provided", "Delete Booking Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.auth.AuthTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC2&quot;, &quot;Create Token test cases&quot;)">runScenario("TC2", "Create Token test cases")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC5&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC5", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.booking.GetAll_IdTest" class="method navigator-link" hash-for-method="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">runScenario("TC7", "Get all booking IDs")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.booking.DeleteTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_33 → Validate booking is deleted with valid ID &amp; token&quot;, &quot;Delete Booking Module&quot;)">
+                  </a> <!-- runScenario("TC_33 → Validate booking is deleted with valid ID & token", "Delete Booking Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_33 → Validate booking is deleted with valid ID & token","Delete Booking Module")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [204] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.delete_booking_stepdef.deleteBooking.the_response_status_code_should_be(deleteBooking.java:134)
+	at ✽.the response status code should be 204(file:///F:/Sprint_Team6/src/test/resources/features/deleteFeature.feature:7)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.booking.GetAll_IdTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC9", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC9","Get all booking IDs")</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC9", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC9","Get all booking IDs")</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:59)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC9", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC9","Get all booking IDs")</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC9&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC9", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC9","Get all booking IDs")</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.auth.AuthTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC4&quot;, &quot;Create Token test cases&quot;)">
+                  </a> <!-- runScenario("TC4", "Create Token test cases") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC4","Create Token test cases")</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;200&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.auth_stepdef.CreateDef.statusCheck(CreateDef.java:95)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/authFeature.feature:36)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC3&quot;, &quot;Create Token test cases&quot;)">
+                  </a> <!-- runScenario("TC3", "Create Token test cases") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC3","Create Token test cases")</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;200&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.auth_stepdef.CreateDef.statusCheck(CreateDef.java:95)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/authFeature.feature:31)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.ping.HealthCheckTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_38 → Validate API responds successfully for health check request&quot;, &quot;Health Check (Ping) API&quot;)">
+                  </a> <!-- runScenario("TC_38 → Validate API responds successfully for health check request", "Health Check (Ping) API") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_38 → Validate API responds successfully for health check request","Health Check (Ping) API")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:6)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_39 → Validate API is accessible multiple times without failure (Data Table)&quot;, &quot;Health Check (Pin...)">
+                  </a> <!-- runScenario("TC_39 → Validate API is accessible multiple times without failure (Data Table)", "Health Check (Pin...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_39 → Validate API is accessible multiple times without failure (Data Table)","Health Check (Ping) API")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.i_send_multiple_get_requests_with_following_data(HealthCheck.java:60)
+	at ✽.I send multiple GET requests with following data(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:16)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_40 → Validate no authentication is required for ping API&quot;, &quot;Health Check (Ping) API&quot;)">
+                  </a> <!-- runScenario("TC_40 → Validate no authentication is required for ping API", "Health Check (Ping) API") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_40 → Validate no authentication is required for ping API","Health Check (Ping) API")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:28)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_41 → Validate API behaviour with uppercase endpoint&quot;, &quot;Health Check (Ping) API&quot;)">
+                  </a> <!-- runScenario("TC_41 → Validate API behaviour with uppercase endpoint", "Health Check (Ping) API") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_41 → Validate API behaviour with uppercase endpoint","Health Check (Ping) API")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:35)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.booking.CreateBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Create booking with missing mandatory field&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Create booking with missing mandatory field", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Create booking with missing mandatory field","Validate Complete Creation of Booking using POST")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [400] but found [500]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:59)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Create booking with invalid date format&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Create booking with invalid date format", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Create booking with invalid date format","Validate Complete Creation of Booking using POST")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [400] but found [200]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:45)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Create booking with totalprice as string&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Create booking with totalprice as string", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Create booking with totalprice as string","Validate Complete Creation of Booking using POST")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [400] but found [200]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:38)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Create booking with empty mandatory fields&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Create booking with empty mandatory fields", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Create booking with empty mandatory fields","Validate Complete Creation of Booking using POST")</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [400] but found [500]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:52)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.booking.UpdateTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_27 Validate update with non-existing booking ID&quot;, &quot;Validate Complete Updation of Booking using P...)">
+                  </a> <!-- runScenario("TC_27 Validate update with non-existing booking ID", "Validate Complete Updation of Booking using P...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_27 Validate update with non-existing booking ID","Validate Complete Updation of Booking using PUT")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Status code mismatch expected [404] but found [405]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at stepdefinitions.update_stepdef.UpdateStepDefinition.validate_status_code(UpdateStepDefinition.java:213)
+	at ✽.Validate status code should be 404(file:///F:/Sprint_Team6/src/test/resources/features/updateFeature.feature:55)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.booking.DeleteTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_34 → Deletion fails when authentication token is missing (Data Table)&quot;, &quot;Delete Booking Module&quot;)">
+                  </a> <!-- runScenario("TC_34 → Deletion fails when authentication token is missing (Data Table)", "Delete Booking Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_34 → Deletion fails when authentication token is missing (Data Table)","Delete Booking Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_35 → Verify deleted booking cannot be retrieved via GET&quot;, &quot;Delete Booking Module&quot;)">
+                  </a> <!-- runScenario("TC_35 → Verify deleted booking cannot be retrieved via GET", "Delete Booking Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_35 → Verify deleted booking cannot be retrieved via GET","Delete Booking Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_36 → Validate error when deleting an already deleted booking&quot;, &quot;Delete Booking Module&quot;)">
+                  </a> <!-- runScenario("TC_36 → Validate error when deleting an already deleted booking", "Delete Booking Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_36 → Validate error when deleting an already deleted booking","Delete Booking Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_37 → Verify 403 error when no authentication is provided&quot;, &quot;Delete Booking Module&quot;)">
+                  </a> <!-- runScenario("TC_37 → Verify 403 error when no authentication is provided", "Delete Booking Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_37 → Verify 403 error when no authentication is provided","Delete Booking Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.booking.GetAll_IdTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC6&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC6", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC6","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC8", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC8","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC7", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC7","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC8", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC8","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC7", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC7","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC8", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC8","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC8&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC8", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC8","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC7", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC7","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC7", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC7","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC5&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC5", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC5","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC7&quot;, &quot;Get all booking IDs&quot;)">
+                  </a> <!-- runScenario("TC7", "Get all booking IDs") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC7","Get all booking IDs")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.booking.PartialUpdateTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_31 Validate multiple fields update&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">
+                  </a> <!-- runScenario("TC_31 Validate multiple fields update", "Validate Partial Update of Booking using PATCH") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_31 Validate multiple fields update","Validate Partial Update of Booking using PATCH")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_28 Validate only firstname is updated&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">
+                  </a> <!-- runScenario("TC_28 Validate only firstname is updated", "Validate Partial Update of Booking using PATCH") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_28 Validate only firstname is updated","Validate Partial Update of Booking using PATCH")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_30 Validate PATCH depositpaid field update&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">
+                  </a> <!-- runScenario("TC_30 Validate PATCH depositpaid field update", "Validate Partial Update of Booking using PATCH") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_30 Validate PATCH depositpaid field update","Validate Partial Update of Booking using PATCH")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_29 Validate only totalprice is updated&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">
+                  </a> <!-- runScenario("TC_29 Validate only totalprice is updated", "Validate Partial Update of Booking using PATCH") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_29 Validate only totalprice is updated","Validate Partial Update of Booking using PATCH")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_32 Validate invalid token error&quot;, &quot;Validate Partial Update of Booking using PATCH&quot;)">
+                  </a> <!-- runScenario("TC_32 Validate invalid token error", "Validate Partial Update of Booking using PATCH") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_32 Validate invalid token error","Validate Partial Update of Booking using PATCH")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.auth.AuthTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC1&quot;, &quot;Create Token test cases&quot;)">
+                  </a> <!-- runScenario("TC1", "Create Token test cases") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC1","Create Token test cases")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC2&quot;, &quot;Create Token test cases&quot;)">
+                  </a> <!-- runScenario("TC2", "Create Token test cases") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC2","Create Token test cases")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC2&quot;, &quot;Create Token test cases&quot;)">
+                  </a> <!-- runScenario("TC2", "Create Token test cases") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC2","Create Token test cases")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC2&quot;, &quot;Create Token test cases&quot;)">
+                  </a> <!-- runScenario("TC2", "Create Token test cases") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC2","Create Token test cases")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.ping.HealthCheckTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_42 → Validate API returns error for invalid endpoint&quot;, &quot;Health Check (Ping) API&quot;)">
+                  </a> <!-- runScenario("TC_42 → Validate API returns error for invalid endpoint", "Health Check (Ping) API") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_42 → Validate API returns error for invalid endpoint","Health Check (Ping) API")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.booking.CreateBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Create new booking with valid data&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Create new booking with valid data", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Create new booking with valid data","Validate Complete Creation of Booking using POST")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Validate request and response data&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Validate request and response data", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Validate request and response data","Validate Complete Creation of Booking using POST")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Create booking and validate booking id&quot;, &quot;Validate Complete Creation of Booking using POST&quot;)">
+                  </a> <!-- runScenario("Create booking and validate booking id", "Validate Complete Creation of Booking using POST") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Create booking and validate booking id","Validate Complete Creation of Booking using POST")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.booking.GetBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_10 Get booking using valid booking id&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">
+                  </a> <!-- runScenario("TC_10 Get booking using valid booking id", "Validate retrieval of Booking using Booking Id") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_10 Get booking using valid booking id","Validate retrieval of Booking using Booking Id")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_13 Validate booking response data values&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">
+                  </a> <!-- runScenario("TC_13 Validate booking response data values", "Validate retrieval of Booking using Booking Id") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_13 Validate booking response data values","Validate retrieval of Booking using Booking Id")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_14 Get error for invalid booking id&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">
+                  </a> <!-- runScenario("TC_14 Get error for invalid booking id", "Validate retrieval of Booking using Booking Id") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_14 Get error for invalid booking id","Validate retrieval of Booking using Booking Id")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_11 Validate booking data is returned&quot;, &quot;Validate retrieval of Booking using Booking Id&quot;)">
+                  </a> <!-- runScenario("TC_11 Validate booking data is returned", "Validate retrieval of Booking using Booking Id") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_11 Validate booking data is returned","Validate retrieval of Booking using Booking Id")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_12 Validate mandatory fields in booking response&quot;, &quot;Validate retrieval of Booking using Booking ...)">
+                  </a> <!-- runScenario("TC_12 Validate mandatory fields in booking response", "Validate retrieval of Booking using Booking ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_12 Validate mandatory fields in booking response","Validate retrieval of Booking using Booking Id")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.booking.UpdateTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_26 Validate update without lastname but valid totalprice &amp; depositpaid&quot;, &quot;Validate Complete Upda...)">
+                  </a> <!-- runScenario("TC_26 Validate update without lastname but valid totalprice & depositpaid", "Validate Complete Upda...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_26 Validate update without lastname but valid totalprice & depositpaid","Validate Complete Updation of Booking using PUT")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_22 Validate update without mandatory field lastname&quot;, &quot;Validate Complete Updation of Booking usi...)">
+                  </a> <!-- runScenario("TC_22 Validate update without mandatory field lastname", "Validate Complete Updation of Booking usi...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_22 Validate update without mandatory field lastname","Validate Complete Updation of Booking using PUT")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_25 Validate update with valid booking dates&quot;, &quot;Validate Complete Updation of Booking using PUT&quot;)">
+                  </a> <!-- runScenario("TC_25 Validate update with valid booking dates", "Validate Complete Updation of Booking using PUT") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_25 Validate update with valid booking dates","Validate Complete Updation of Booking using PUT")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_23 Validate complete update with valid data&quot;, &quot;Validate Complete Updation of Booking using PUT&quot;)">
+                  </a> <!-- runScenario("TC_23 Validate complete update with valid data", "Validate Complete Updation of Booking using PUT") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_23 Validate complete update with valid data","Validate Complete Updation of Booking using PUT")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC_24 Validate update with all fields changed&quot;, &quot;Validate Complete Updation of Booking using PUT&quot;)">
+                  </a> <!-- runScenario("TC_24 Validate update with all fields changed", "Validate Complete Updation of Booking using PUT") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC_24 Validate update with all fields changed","Validate Complete Updation of Booking using PUT")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\RAJMOHAN THANGARAJU\AppData\Local\Temp\testng-eclipse-1703306844\testng-customsuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;runners.ping.HealthCheckTest&quot;/&gt;
+      &lt;class name=&quot;utils.excelUtility.ExcelUtilityPartialUpdate&quot;/&gt;
+      &lt;class name=&quot;runners.booking.CreateBookingTest&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.health_check_stepdef.HealthCheck&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.create_booking_stepdef.CreateBookingStepDef&quot;/&gt;
+      &lt;class name=&quot;runners.booking.UpdateTest&quot;/&gt;
+      &lt;class name=&quot;utils.excelUtility.ExcelUtilityForCreate&quot;/&gt;
+      &lt;class name=&quot;runners.booking.GetAll_IdTest&quot;/&gt;
+      &lt;class name=&quot;runners.booking.DeleteTest&quot;/&gt;
+      &lt;class name=&quot;utils.fileUtility.FileUtility&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.get_all_ids_stepdef.GetAll_IdDef&quot;/&gt;
+      &lt;class name=&quot;dto.AuthObj&quot;/&gt;
+      &lt;class name=&quot;utils.excelUtility.ExcelUtilityForAuth&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.delete_booking_stepdef.deleteBooking&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.get_booking_stepdef.GetBookingStepDef&quot;/&gt;
+      &lt;class name=&quot;utils.excelUtility.ExcelUtilityUpdate&quot;/&gt;
+      &lt;class name=&quot;runners.booking.GetBookingTest&quot;/&gt;
+      &lt;class name=&quot;hooks.Hooks&quot;/&gt;
+      &lt;class name=&quot;runners.booking.PartialUpdateTest&quot;/&gt;
+      &lt;class name=&quot;runners.auth.AuthTest&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.update_stepdef.UpdateStepDefinition&quot;/&gt;
+      &lt;class name=&quot;utils.fileUtility.Token&quot;/&gt;
+      &lt;class name=&quot;stepdefinitions.partial_update_stepdef.PartialUpdateStepDef&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Default test (23 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(54);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'runners.booking.DeleteTest')
+data.setCell(0, 3, 4535);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'runners.booking.CreateBookingTest')
+data.setCell(1, 3, 4182);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'runners.booking.DeleteTest')
+data.setCell(2, 3, 3960);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(3, 3, 3907);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(4, 3, 3906);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(5, 3, 3878);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(6, 3, 3861);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(7, 3, 3836);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'runners.booking.UpdateTest')
+data.setCell(8, 3, 3711);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'runners.booking.UpdateTest')
+data.setCell(9, 3, 3699);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'runners.booking.UpdateTest')
+data.setCell(10, 3, 3658);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'runners.booking.PartialUpdateTest')
+data.setCell(11, 3, 3643);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'runners.booking.UpdateTest')
+data.setCell(12, 3, 3642);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'runners.booking.PartialUpdateTest')
+data.setCell(13, 3, 3641);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'runners.booking.UpdateTest')
+data.setCell(14, 3, 3609);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'runners.booking.UpdateTest')
+data.setCell(15, 3, 3605);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'runners.booking.PartialUpdateTest')
+data.setCell(16, 3, 3571);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'runScenario')
+data.setCell(17, 2, 'runners.booking.GetBookingTest')
+data.setCell(17, 3, 3544);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'runScenario')
+data.setCell(18, 2, 'runners.booking.PartialUpdateTest')
+data.setCell(18, 3, 3544);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'runScenario')
+data.setCell(19, 2, 'runners.booking.PartialUpdateTest')
+data.setCell(19, 3, 3537);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'runScenario')
+data.setCell(20, 2, 'runners.booking.DeleteTest')
+data.setCell(20, 3, 3363);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'runScenario')
+data.setCell(21, 2, 'runners.ping.HealthCheckTest')
+data.setCell(21, 3, 2802);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'runScenario')
+data.setCell(22, 2, 'runners.booking.GetBookingTest')
+data.setCell(22, 3, 2466);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'runScenario')
+data.setCell(23, 2, 'runners.booking.GetBookingTest')
+data.setCell(23, 3, 2428);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'runScenario')
+data.setCell(24, 2, 'runners.booking.GetBookingTest')
+data.setCell(24, 3, 2360);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'runScenario')
+data.setCell(25, 2, 'runners.booking.GetBookingTest')
+data.setCell(25, 3, 2256);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'runScenario')
+data.setCell(26, 2, 'runners.booking.DeleteTest')
+data.setCell(26, 3, 2253);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'runScenario')
+data.setCell(27, 2, 'runners.booking.DeleteTest')
+data.setCell(27, 3, 2240);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'runScenario')
+data.setCell(28, 2, 'runners.booking.CreateBookingTest')
+data.setCell(28, 3, 1630);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'runScenario')
+data.setCell(29, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(29, 3, 1592);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'runScenario')
+data.setCell(30, 2, 'runners.auth.AuthTest')
+data.setCell(30, 3, 1274);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'runScenario')
+data.setCell(31, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(31, 3, 1237);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'runScenario')
+data.setCell(32, 2, 'runners.booking.CreateBookingTest')
+data.setCell(32, 3, 1232);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'runScenario')
+data.setCell(33, 2, 'runners.auth.AuthTest')
+data.setCell(33, 3, 1221);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'runScenario')
+data.setCell(34, 2, 'runners.booking.CreateBookingTest')
+data.setCell(34, 3, 1221);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'runScenario')
+data.setCell(35, 2, 'runners.ping.HealthCheckTest')
+data.setCell(35, 3, 1220);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'runScenario')
+data.setCell(36, 2, 'runners.ping.HealthCheckTest')
+data.setCell(36, 3, 1217);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'runScenario')
+data.setCell(37, 2, 'runners.auth.AuthTest')
+data.setCell(37, 3, 1215);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'runScenario')
+data.setCell(38, 2, 'runners.booking.CreateBookingTest')
+data.setCell(38, 3, 1214);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'runScenario')
+data.setCell(39, 2, 'runners.auth.AuthTest')
+data.setCell(39, 3, 1209);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'runScenario')
+data.setCell(40, 2, 'runners.booking.CreateBookingTest')
+data.setCell(40, 3, 1209);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'runScenario')
+data.setCell(41, 2, 'runners.ping.HealthCheckTest')
+data.setCell(41, 3, 1208);
+data.setCell(42, 0, 42)
+data.setCell(42, 1, 'runScenario')
+data.setCell(42, 2, 'runners.auth.AuthTest')
+data.setCell(42, 3, 1205);
+data.setCell(43, 0, 43)
+data.setCell(43, 1, 'runScenario')
+data.setCell(43, 2, 'runners.booking.CreateBookingTest')
+data.setCell(43, 3, 1205);
+data.setCell(44, 0, 44)
+data.setCell(44, 1, 'runScenario')
+data.setCell(44, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(44, 3, 1204);
+data.setCell(45, 0, 45)
+data.setCell(45, 1, 'runScenario')
+data.setCell(45, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(45, 3, 1194);
+data.setCell(46, 0, 46)
+data.setCell(46, 1, 'runScenario')
+data.setCell(46, 2, 'runners.ping.HealthCheckTest')
+data.setCell(46, 3, 1184);
+data.setCell(47, 0, 47)
+data.setCell(47, 1, 'runScenario')
+data.setCell(47, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(47, 3, 1180);
+data.setCell(48, 0, 48)
+data.setCell(48, 1, 'runScenario')
+data.setCell(48, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(48, 3, 1174);
+data.setCell(49, 0, 49)
+data.setCell(49, 1, 'runScenario')
+data.setCell(49, 2, 'runners.auth.AuthTest')
+data.setCell(49, 3, 1173);
+data.setCell(50, 0, 50)
+data.setCell(50, 1, 'runScenario')
+data.setCell(50, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(50, 3, 1169);
+data.setCell(51, 0, 51)
+data.setCell(51, 1, 'runScenario')
+data.setCell(51, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(51, 3, 1160);
+data.setCell(52, 0, 52)
+data.setCell(52, 1, 'runScenario')
+data.setCell(52, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(52, 3, 1146);
+data.setCell(53, 0, 53)
+data.setCell(53, 1, 'runScenario')
+data.setCell(53, 2, 'runners.booking.GetAll_IdTest')
+data.setCell(53, 3, 1142);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.ping.HealthCheckTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC_38 → Validate API responds successfully for health check request", "Health Check (Ping) API")</span>
+                <span class="method-start">749 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC_39 → Validate API is accessible multiple times without failure (Data Table)", "Health Check (Pin...)</span>
+                <span class="method-start">3557 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC_40 → Validate no authentication is required for ping API", "Health Check (Ping) API")</span>
+                <span class="method-start">4780 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC_41 → Validate API behaviour with uppercase endpoint", "Health Check (Ping) API")</span>
+                <span class="method-start">5993 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_42 → Validate API returns error for invalid endpoint", "Health Check (Ping) API")</span>
+                <span class="method-start">7213 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">8403 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.booking.CreateBookingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">8682 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Create new booking with valid data", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">8698 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Create booking and validate booking id", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">12883 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Validate request and response data", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">14090 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Create booking with totalprice as string", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">15721 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Create booking with invalid date format", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">16943 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Create booking with empty mandatory fields", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">18177 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Create booking with missing mandatory field", "Validate Complete Creation of Booking using POST")</span>
+                <span class="method-start">19393 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">20605 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.booking.UpdateTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">20663 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_22 Validate update without mandatory field lastname", "Validate Complete Updation of Booking usi...)</span>
+                <span class="method-start">20678 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_23 Validate complete update with valid data", "Validate Complete Updation of Booking using PUT")</span>
+                <span class="method-start">24288 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_24 Validate update with all fields changed", "Validate Complete Updation of Booking using PUT")</span>
+                <span class="method-start">27933 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_25 Validate update with valid booking dates", "Validate Complete Updation of Booking using PUT")</span>
+                <span class="method-start">31646 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_26 Validate update without lastname but valid totalprice & depositpaid", "Validate Complete Upda...)</span>
+                <span class="method-start">35347 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC_27 Validate update with non-existing booking ID", "Validate Complete Updation of Booking using P...)</span>
+                <span class="method-start">38954 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">42613 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.booking.GetAll_IdTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">42666 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC5", "Get all booking IDs")</span>
+                <span class="method-start">42698 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC6", "Get all booking IDs")</span>
+                <span class="method-start">44290 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC7", "Get all booking IDs")</span>
+                <span class="method-start">45528 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC7", "Get all booking IDs")</span>
+                <span class="method-start">49435 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC7", "Get all booking IDs")</span>
+                <span class="method-start">53314 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC7", "Get all booking IDs")</span>
+                <span class="method-start">57177 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC7", "Get all booking IDs")</span>
+                <span class="method-start">61014 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC8", "Get all booking IDs")</span>
+                <span class="method-start">64924 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC8", "Get all booking IDs")</span>
+                <span class="method-start">66130 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC8", "Get all booking IDs")</span>
+                <span class="method-start">67325 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC8", "Get all booking IDs")</span>
+                <span class="method-start">68501 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC9", "Get all booking IDs")</span>
+                <span class="method-start">69662 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC9", "Get all booking IDs")</span>
+                <span class="method-start">70844 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC9", "Get all booking IDs")</span>
+                <span class="method-start">72014 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC9", "Get all booking IDs")</span>
+                <span class="method-start">73158 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">74306 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.booking.DeleteTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">74419 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC_33 → Validate booking is deleted with valid ID & token", "Delete Booking Module")</span>
+                <span class="method-start">74429 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_34 → Deletion fails when authentication token is missing (Data Table)", "Delete Booking Module")</span>
+                <span class="method-start">78390 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_35 → Verify deleted booking cannot be retrieved via GET", "Delete Booking Module")</span>
+                <span class="method-start">80644 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_36 → Validate error when deleting an already deleted booking", "Delete Booking Module")</span>
+                <span class="method-start">85180 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_37 → Verify 403 error when no authentication is provided", "Delete Booking Module")</span>
+                <span class="method-start">88545 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">90787 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.booking.GetBookingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">90873 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_10 Get booking using valid booking id", "Validate retrieval of Booking using Booking Id")</span>
+                <span class="method-start">90886 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_11 Validate booking data is returned", "Validate retrieval of Booking using Booking Id")</span>
+                <span class="method-start">93143 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_12 Validate mandatory fields in booking response", "Validate retrieval of Booking using Booking ...)</span>
+                <span class="method-start">95504 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_13 Validate booking response data values", "Validate retrieval of Booking using Booking Id")</span>
+                <span class="method-start">97972 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_14 Get error for invalid booking id", "Validate retrieval of Booking using Booking Id")</span>
+                <span class="method-start">100401 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">103946 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.booking.PartialUpdateTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">104003 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_28 Validate only firstname is updated", "Validate Partial Update of Booking using PATCH")</span>
+                <span class="method-start">104016 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_29 Validate only totalprice is updated", "Validate Partial Update of Booking using PATCH")</span>
+                <span class="method-start">107590 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_30 Validate PATCH depositpaid field update", "Validate Partial Update of Booking using PATCH")</span>
+                <span class="method-start">111128 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_31 Validate multiple fields update", "Validate Partial Update of Booking using PATCH")</span>
+                <span class="method-start">114772 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC_32 Validate invalid token error", "Validate Partial Update of Booking using PATCH")</span>
+                <span class="method-start">118415 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">121961 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.auth.AuthTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@71390c8)</span>
+                <span class="method-start">122014 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC1", "Create Token test cases")</span>
+                <span class="method-start">122029 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC2", "Create Token test cases")</span>
+                <span class="method-start">123305 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC2", "Create Token test cases")</span>
+                <span class="method-start">124517 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC2", "Create Token test cases")</span>
+                <span class="method-start">125726 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC3", "Create Token test cases")</span>
+                <span class="method-start">126949 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC4", "Create Token test cases")</span>
+                <span class="method-start">128123 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">129339 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

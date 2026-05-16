@@ -1,0 +1,973 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>38/16/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Apr 30 08:35:25 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>129 seconds (129422 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create booking with missing mandatory field", "Validate Complete Creation of Booking using POST"</td>
+<td><div><pre>java.lang.AssertionError: expected [400] but found [500]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:59)
+</pre></div><a href='#' onClick='toggleBox("stack-trace738648389", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace738648389'><pre>java.lang.AssertionError: expected [400] but found [500]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:59)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.ping.HealthCheckTest.runScenario()'><b>runScenario</b><br>Test class: runners.ping.HealthCheckTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_38 → Validate API responds successfully for health check request", "Health Check (Ping) API"</td>
+<td><div><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:6)
+</pre></div><a href='#' onClick='toggleBox("stack-trace663824117", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace663824117'><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:6)
+</pre></div></td>
+<td>2</td>
+<td>runners.ping.HealthCheckTest@399c4be1</td></tr>
+<tr>
+<td title='runners.ping.HealthCheckTest.runScenario()'><b>runScenario</b><br>Test class: runners.ping.HealthCheckTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_39 → Validate API is accessible multiple times without failure (Data Table)", "Health Check (Ping) API"</td>
+<td><div><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.i_send_multiple_get_requests_with_following_data(HealthCheck.java:60)
+	at ✽.I send multiple GET requests with following data(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:16)
+</pre></div><a href='#' onClick='toggleBox("stack-trace334761329", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace334761329'><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.i_send_multiple_get_requests_with_following_data(HealthCheck.java:60)
+	at ✽.I send multiple GET requests with following data(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:16)
+</pre></div></td>
+<td>1</td>
+<td>runners.ping.HealthCheckTest@399c4be1</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC9", "Get all booking IDs"</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1212561664", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1212561664'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC9", "Get all booking IDs"</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:59)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1742810664", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1742810664'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:59)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.DeleteTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.DeleteTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_33 → Validate booking is deleted with valid ID & token", "Delete Booking Module"</td>
+<td><div><pre>java.lang.AssertionError: expected [204] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.delete_booking_stepdef.deleteBooking.the_response_status_code_should_be(deleteBooking.java:134)
+	at ✽.the response status code should be 204(file:///F:/Sprint_Team6/src/test/resources/features/deleteFeature.feature:7)
+</pre></div><a href='#' onClick='toggleBox("stack-trace583777927", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace583777927'><pre>java.lang.AssertionError: expected [204] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.delete_booking_stepdef.deleteBooking.the_response_status_code_should_be(deleteBooking.java:134)
+	at ✽.the response status code should be 204(file:///F:/Sprint_Team6/src/test/resources/features/deleteFeature.feature:7)
+</pre></div></td>
+<td>3</td>
+<td>runners.booking.DeleteTest@7494f96a</td></tr>
+<tr>
+<td title='runners.auth.AuthTest.runScenario()'><b>runScenario</b><br>Test class: runners.auth.AuthTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC4", "Create Token test cases"</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;200&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.auth_stepdef.CreateDef.statusCheck(CreateDef.java:95)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/authFeature.feature:36)
+</pre></div><a href='#' onClick='toggleBox("stack-trace957997783", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace957997783'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;200&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.auth_stepdef.CreateDef.statusCheck(CreateDef.java:95)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/authFeature.feature:36)
+</pre></div></td>
+<td>1</td>
+<td>runners.auth.AuthTest@1757cd72</td></tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create booking with invalid date format", "Validate Complete Creation of Booking using POST"</td>
+<td><div><pre>java.lang.AssertionError: expected [400] but found [200]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:45)
+</pre></div><a href='#' onClick='toggleBox("stack-trace75249006", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace75249006'><pre>java.lang.AssertionError: expected [400] but found [200]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:45)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create booking with totalprice as string", "Validate Complete Creation of Booking using POST"</td>
+<td><div><pre>java.lang.AssertionError: expected [400] but found [200]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:38)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1725187457", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1725187457'><pre>java.lang.AssertionError: expected [400] but found [200]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:38)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create booking with empty mandatory fields", "Validate Complete Creation of Booking using POST"</td>
+<td><div><pre>java.lang.AssertionError: expected [400] but found [500]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:52)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1934157662", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1934157662'><pre>java.lang.AssertionError: expected [400] but found [500]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.create_booking_stepdef.CreateBookingStepDef.validateStatusCode(CreateBookingStepDef.java:150)
+	at ✽.the response statuscode for post is 400(file:///F:/Sprint_Team6/src/test/resources/features/createBookingFeature.feature:52)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC9", "Get all booking IDs"</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div><a href='#' onClick='toggleBox("stack-trace321068667", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace321068667'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC9", "Get all booking IDs"</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1118775671", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1118775671'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.get_all_ids_stepdef.GetAll_IdDef.StatusCheck(GetAll_IdDef.java:77)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/getAllBookingIdsFeature.feature:44)
+</pre></div></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.ping.HealthCheckTest.runScenario()'><b>runScenario</b><br>Test class: runners.ping.HealthCheckTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_40 → Validate no authentication is required for ping API", "Health Check (Ping) API"</td>
+<td><div><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:28)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1229526896", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1229526896'><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:28)
+</pre></div></td>
+<td>1</td>
+<td>runners.ping.HealthCheckTest@399c4be1</td></tr>
+<tr>
+<td title='runners.auth.AuthTest.runScenario()'><b>runScenario</b><br>Test class: runners.auth.AuthTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC3", "Create Token test cases"</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;200&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.auth_stepdef.CreateDef.statusCheck(CreateDef.java:95)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/authFeature.feature:31)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1964106568", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1964106568'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;200&gt;.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:72)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:105)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:499)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:684)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:193)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:61)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:127)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at io.restassured.internal.ValidatableResponseImpl.super$2$statusCode(ValidatableResponseImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1268)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnSuperN(ScriptBytecodeAdapter.java:144)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy:142)
+	at io.restassured.internal.ValidatableResponseImpl.statusCode(ValidatableResponseImpl.groovy)
+	at stepdefinitions.auth_stepdef.CreateDef.statusCheck(CreateDef.java:95)
+	at ✽.status code must be 400(file:///F:/Sprint_Team6/src/test/resources/features/authFeature.feature:31)
+</pre></div></td>
+<td>1</td>
+<td>runners.auth.AuthTest@1757cd72</td></tr>
+<tr>
+<td title='runners.booking.UpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.UpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_27 Validate update with non-existing booking ID", "Validate Complete Updation of Booking using PUT"</td>
+<td><div><pre>java.lang.AssertionError: Status code mismatch expected [404] but found [405]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at stepdefinitions.update_stepdef.UpdateStepDefinition.validate_status_code(UpdateStepDefinition.java:213)
+	at ✽.Validate status code should be 404(file:///F:/Sprint_Team6/src/test/resources/features/updateFeature.feature:55)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1872453377", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1872453377'><pre>java.lang.AssertionError: Status code mismatch expected [404] but found [405]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at stepdefinitions.update_stepdef.UpdateStepDefinition.validate_status_code(UpdateStepDefinition.java:213)
+	at ✽.Validate status code should be 404(file:///F:/Sprint_Team6/src/test/resources/features/updateFeature.feature:55)
+</pre></div></td>
+<td>3</td>
+<td>runners.booking.UpdateTest@192c3f1e</td></tr>
+<tr>
+<td title='runners.ping.HealthCheckTest.runScenario()'><b>runScenario</b><br>Test class: runners.ping.HealthCheckTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_41 → Validate API behaviour with uppercase endpoint", "Health Check (Ping) API"</td>
+<td><div><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:35)
+</pre></div><a href='#' onClick='toggleBox("stack-trace808485741", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace808485741'><pre>java.lang.AssertionError: expected [200] but found [201]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1577)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:1418)
+	at org.testng.Assert.assertEquals(Assert.java:1382)
+	at org.testng.Assert.assertEquals(Assert.java:1428)
+	at stepdefinitions.health_check_stepdef.HealthCheck.the_response_status_code_should_be(HealthCheck.java:72)
+	at ✽.the response status code should be 200(file:///F:/Sprint_Team6/src/test/resources/features/healthcheckFeature.feature:35)
+</pre></div></td>
+<td>1</td>
+<td>runners.ping.HealthCheckTest@399c4be1</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.booking.UpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.UpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_26 Validate update without lastname but valid totalprice & depositpaid", "Validate Complete Updation of Booking using PUT"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.UpdateTest@192c3f1e</td></tr>
+<tr>
+<td title='runners.booking.DeleteTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.DeleteTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_34 → Deletion fails when authentication token is missing (Data Table)", "Delete Booking Module"</td>
+<td></td>
+<td>2</td>
+<td>runners.booking.DeleteTest@7494f96a</td></tr>
+<tr>
+<td title='runners.auth.AuthTest.runScenario()'><b>runScenario</b><br>Test class: runners.auth.AuthTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC1", "Create Token test cases"</td>
+<td></td>
+<td>1</td>
+<td>runners.auth.AuthTest@1757cd72</td></tr>
+<tr>
+<td title='runners.auth.AuthTest.runScenario()'><b>runScenario</b><br>Test class: runners.auth.AuthTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC2", "Create Token test cases"</td>
+<td></td>
+<td>1</td>
+<td>runners.auth.AuthTest@1757cd72</td></tr>
+<tr>
+<td title='runners.booking.GetBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_10 Get booking using valid booking id", "Validate retrieval of Booking using Booking Id"</td>
+<td></td>
+<td>2</td>
+<td>runners.booking.GetBookingTest@561b6512</td></tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create new booking with valid data", "Validate Complete Creation of Booking using POST"</td>
+<td></td>
+<td>4</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.booking.GetBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_13 Validate booking response data values", "Validate retrieval of Booking using Booking Id"</td>
+<td></td>
+<td>2</td>
+<td>runners.booking.GetBookingTest@561b6512</td></tr>
+<tr>
+<td title='runners.booking.UpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.UpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_22 Validate update without mandatory field lastname", "Validate Complete Updation of Booking using PUT"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.UpdateTest@192c3f1e</td></tr>
+<tr>
+<td title='runners.booking.GetBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_14 Get error for invalid booking id", "Validate retrieval of Booking using Booking Id"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.GetBookingTest@561b6512</td></tr>
+<tr>
+<td title='runners.ping.HealthCheckTest.runScenario()'><b>runScenario</b><br>Test class: runners.ping.HealthCheckTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_42 → Validate API returns error for invalid endpoint", "Health Check (Ping) API"</td>
+<td></td>
+<td>1</td>
+<td>runners.ping.HealthCheckTest@399c4be1</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC6", "Get all booking IDs"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC8", "Get all booking IDs"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC7", "Get all booking IDs"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.DeleteTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.DeleteTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_35 → Verify deleted booking cannot be retrieved via GET", "Delete Booking Module"</td>
+<td></td>
+<td>4</td>
+<td>runners.booking.DeleteTest@7494f96a</td></tr>
+<tr>
+<td title='runners.booking.UpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.UpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_25 Validate update with valid booking dates", "Validate Complete Updation of Booking using PUT"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.UpdateTest@192c3f1e</td></tr>
+<tr>
+<td title='runners.booking.GetBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_11 Validate booking data is returned", "Validate retrieval of Booking using Booking Id"</td>
+<td></td>
+<td>2</td>
+<td>runners.booking.GetBookingTest@561b6512</td></tr>
+<tr>
+<td title='runners.booking.UpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.UpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_23 Validate complete update with valid data", "Validate Complete Updation of Booking using PUT"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.UpdateTest@192c3f1e</td></tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate request and response data", "Validate Complete Creation of Booking using POST"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.auth.AuthTest.runScenario()'><b>runScenario</b><br>Test class: runners.auth.AuthTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC2", "Create Token test cases"</td>
+<td></td>
+<td>1</td>
+<td>runners.auth.AuthTest@1757cd72</td></tr>
+<tr>
+<td title='runners.booking.PartialUpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.PartialUpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_31 Validate multiple fields update", "Validate Partial Update of Booking using PATCH"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.PartialUpdateTest@2e377400</td></tr>
+<tr>
+<td title='runners.booking.UpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.UpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_24 Validate update with all fields changed", "Validate Complete Updation of Booking using PUT"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.UpdateTest@192c3f1e</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC8", "Get all booking IDs"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.CreateBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.CreateBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create booking and validate booking id", "Validate Complete Creation of Booking using POST"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.CreateBookingTest@1e178745</td></tr>
+<tr>
+<td title='runners.booking.PartialUpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.PartialUpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_28 Validate only firstname is updated", "Validate Partial Update of Booking using PATCH"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.PartialUpdateTest@2e377400</td></tr>
+<tr>
+<td title='runners.booking.PartialUpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.PartialUpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_30 Validate PATCH depositpaid field update", "Validate Partial Update of Booking using PATCH"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.PartialUpdateTest@2e377400</td></tr>
+<tr>
+<td title='runners.booking.GetBookingTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetBookingTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_12 Validate mandatory fields in booking response", "Validate retrieval of Booking using Booking Id"</td>
+<td></td>
+<td>2</td>
+<td>runners.booking.GetBookingTest@561b6512</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC7", "Get all booking IDs"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.PartialUpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.PartialUpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_29 Validate only totalprice is updated", "Validate Partial Update of Booking using PATCH"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.PartialUpdateTest@2e377400</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC8", "Get all booking IDs"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC8", "Get all booking IDs"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.PartialUpdateTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.PartialUpdateTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_32 Validate invalid token error", "Validate Partial Update of Booking using PATCH"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.PartialUpdateTest@2e377400</td></tr>
+<tr>
+<td title='runners.booking.DeleteTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.DeleteTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_36 → Validate error when deleting an already deleted booking", "Delete Booking Module"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.DeleteTest@7494f96a</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC7", "Get all booking IDs"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC7", "Get all booking IDs"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.DeleteTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.DeleteTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC_37 → Verify 403 error when no authentication is provided", "Delete Booking Module"</td>
+<td></td>
+<td>2</td>
+<td>runners.booking.DeleteTest@7494f96a</td></tr>
+<tr>
+<td title='runners.auth.AuthTest.runScenario()'><b>runScenario</b><br>Test class: runners.auth.AuthTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC2", "Create Token test cases"</td>
+<td></td>
+<td>1</td>
+<td>runners.auth.AuthTest@1757cd72</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC5", "Get all booking IDs"</td>
+<td></td>
+<td>1</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+<tr>
+<td title='runners.booking.GetAll_IdTest.runScenario()'><b>runScenario</b><br>Test class: runners.booking.GetAll_IdTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC7", "Get all booking IDs"</td>
+<td></td>
+<td>3</td>
+<td>runners.booking.GetAll_IdTest@26b3fd41</td></tr>
+</table><p>
+</body>
+</html>
